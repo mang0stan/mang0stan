@@ -6,7 +6,7 @@ Archipelo builds security infrastructure for how software gets made. Our current
 
 My background is recruitment, HR and operations, so I design for how people, structure and strategy compound together.
 
-#### What I build
+#### My expertise
 
 - **AI-native operating systems:** cadences, decision logs and reporting that make a startup clearer and faster to decide.
 - **Context engineering:** giving AI agents the company context they need (glossaries, decision records, team maps, CLAUDE.md patterns) so their output is useful on day one.
@@ -14,11 +14,11 @@ My background is recruitment, HR and operations, so I design for how people, str
 
 #### Currently building
 
-**ai-resume-builder**: turns a verified fact base and a job description into a tailored resume, a fit score and an ATS check. Every line traces back to a real fact, so it can't invent experience. Building it in public, starting this week.
+**ai-resume-builder**: turns a verified fact base and a job description into a tailored resume, a fit score and an ATS check. Every line traces back to a real fact, so it can't invent experience. Building it in public, starting this week. Inspiration credit to Nate B. Jones. 
 
-#### Elsewhere
+#### Social
 
-[stankapusta.ai](https://stankapusta.ai) · [LinkedIn](https://www.linkedin.com/in/stankapusta/) · Kraków
+[stankapusta.ai](https://stankapusta.ai) · [LinkedIn](https://www.linkedin.com/in/stankapusta/) · 
 
 ---
 
