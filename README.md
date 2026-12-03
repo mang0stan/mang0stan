@@ -18,7 +18,7 @@ My background is recruitment, HR and operations, so I design for how people, str
 
 #### Elsewhere
 
-[stankapusta.ai](https://stankapusta.ai) · Kraków
+[stankapusta.ai](https://stankapusta.ai) · [LinkedIn](https://www.linkedin.com/in/stankapusta/) · Kraków
 
 ---
 
