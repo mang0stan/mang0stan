@@ -18,11 +18,8 @@ Next on the bench: `agent-evals` · `chief-of-staff-skills` · `company-context-
 
 #### Find me
 
-- **Work:** [stankapusta.ai](https://stankapusta.ai) · [LinkedIn](https://www.linkedin.com/in/stankapusta/)
-- **Events:** [Luma](LUMA_URL), the meetups and sessions I host or show up to
-- **Community:** [Discord](DISCORD_URL), for ops, AI and context-engineering talk
-- **Off the clock:** [Strava](STRAVA_URL) · behind the decks as a vinyl DJ
+[stankapusta.ai](https://stankapusta.ai) · [LinkedIn](https://www.linkedin.com/in/stankapusta/)
 
 ---
 
-<sub>Rome wasn't built in a day, but then I wasn't on that particular job. Design the flow, and performance follows.</sub>
+<sub>Rome wasn't built in a day, but then I wasn't on that particular job. Off the clock I'm a vinyl DJ: design the flow, and performance follows.</sub>
